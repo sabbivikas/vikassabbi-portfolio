@@ -53,6 +53,11 @@ const Bio = () => {
       </p>
 
       <p>
+        i also built <L href="https://csusimulator.com">csu simulator</L>, an unofficial cleveland
+        state university simulator.
+      </p>
+
+      <p>
         other things i've made: <L href="https://apps.apple.com/us/app/aura-emotional-companion/id6752574726">aura</L>,
         an emotional companion on ios.{' '}
         <L href="https://hire-ai.ai.studio">hireai</L>, a
